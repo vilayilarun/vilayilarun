@@ -1,4 +1,4 @@
-<h1 align="center">Arun</h1>
+<h1 align="center"><img src="assets/profile-header.svg" width="960" alt="Arun — cloud-native platform engineering" /></h1>
 
 <p align="center">
   <strong>Lead DevOps &amp; Cloud-Native Engineer · Kubernetes Architect</strong>
@@ -24,6 +24,8 @@
 ---
 
 ## Engineering focus
+
+![Platform engineering workflow showing provisioning, Kubernetes workloads, GitOps delivery, observability, and security across the lifecycle](assets/platform-workflow.svg)
 
 ### Kubernetes and multi-cloud architecture
 
@@ -76,5 +78,5 @@ I’m exploring AI-assisted engineering workflows with **OpenAI and LangChain**,
 
 <p align="center">
   <strong><a href="https://www.linkedin.com/in/vilayilarun/">Connect on LinkedIn</a></strong> ·
-  <a href="#arun">Back to top</a>
+  <a href="#engineering-focus">Engineering focus</a>
 </p>
