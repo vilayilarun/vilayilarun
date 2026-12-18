@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="688" viewBox="0 0 1000 688" role="img" aria-label="Technology stack">
+<rect width="1000" height="688" rx="22" fill="#0B1220"/>
+<text x="40" y="46" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Technology stack</text>
+<text x="960" y="46" text-anchor="end" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#64748B">from the data center to the cloud</text>
+<rect x="24" y="70" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="70" width="6" height="44" rx="3" fill="#FB923C"/>
+<text x="46" y="98" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FB923C">Cloud</text>
+<rect x="250" y="79" width="49" height="26" rx="13" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.45"/><text x="274" y="97" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">AWS</text>
+<rect x="307" y="79" width="140" height="26" rx="13" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.45"/><text x="377" y="97" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Microsoft Azure</text>
+<rect x="455" y="79" width="117" height="26" rx="13" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.45"/><text x="513" y="97" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Google Cloud</text>
+<rect x="24" y="124" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="124" width="6" height="44" rx="3" fill="#A78BFA"/>
+<text x="46" y="152" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#A78BFA">Virtualization</text>
+<rect x="250" y="133" width="132" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text x="316" y="151" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">VMware vSphere</text>
+<rect x="390" y="133" width="49" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text x="415" y="151" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">KVM</text>
+<rect x="447" y="133" width="56" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/><text x="475" y="151" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">QEMU</text>
+<rect x="24" y="178" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="178" width="6" height="44" rx="3" fill="#60A5FA"/>
+<text x="46" y="206" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#60A5FA">Cloud Kubernetes</text>
+<rect x="250" y="187" width="102" height="26" rx="13" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.45"/><text x="301" y="205" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Amazon EKS</text>
+<rect x="360" y="187" width="94" height="26" rx="13" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.45"/><text x="407" y="205" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Azure AKS</text>
+<rect x="462" y="187" width="102" height="26" rx="13" fill="#60A5FA" fill-opacity="0.12" stroke="#60A5FA" stroke-opacity="0.45"/><text x="513" y="205" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Google GKE</text>
+<rect x="24" y="232" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="232" width="6" height="44" rx="3" fill="#3B82F6"/>
+<text x="46" y="260" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#3B82F6">On-prem Kubernetes</text>
+<rect x="250" y="241" width="178" height="26" rx="13" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.45"/><text x="339" y="259" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Kubernetes on VMware</text>
+<rect x="436" y="241" width="155" height="26" rx="13" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.45"/><text x="514" y="259" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Kubernetes on KVM</text>
+<rect x="599" y="241" width="170" height="26" rx="13" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.45"/><text x="684" y="259" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Bare-metal clusters</text>
+<rect x="24" y="286" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="286" width="6" height="44" rx="3" fill="#22D3EE"/>
+<text x="46" y="314" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#22D3EE">Containers &amp; artifacts</text>
+<rect x="250" y="295" width="72" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/><text x="286" y="313" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Docker</text>
+<rect x="330" y="295" width="56" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/><text x="358" y="313" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Helm</text>
+<rect x="394" y="295" width="64" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/><text x="426" y="313" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Istio</text>
+<rect x="466" y="295" width="132" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/><text x="532" y="313" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Sonatype Nexus</text>
+<rect x="24" y="340" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="340" width="6" height="44" rx="3" fill="#F87171"/>
+<text x="46" y="368" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#F87171">Network security</text>
+<rect x="250" y="349" width="94" height="26" rx="13" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/><text x="297" y="367" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">FortiGate</text>
+<rect x="352" y="349" width="140" height="26" rx="13" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/><text x="422" y="367" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Sophos Firewall</text>
+<rect x="500" y="349" width="117" height="26" rx="13" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/><text x="559" y="367" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">AWS Firewall</text>
+<rect x="626" y="349" width="132" height="26" rx="13" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/><text x="692" y="367" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Azure Firewall</text>
+<rect x="766" y="349" width="117" height="26" rx="13" fill="#F87171" fill-opacity="0.12" stroke="#F87171" stroke-opacity="0.45"/><text x="825" y="367" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">GCP Firewall</text>
+<rect x="24" y="394" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="394" width="6" height="44" rx="3" fill="#94A3B8"/>
+<text x="46" y="422" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#94A3B8">Infrastructure as code</text>
+<rect x="250" y="403" width="94" height="26" rx="13" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-opacity="0.45"/><text x="297" y="421" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Terraform</text>
+<rect x="352" y="403" width="102" height="26" rx="13" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-opacity="0.45"/><text x="403" y="421" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Terragrunt</text>
+<rect x="462" y="403" width="79" height="26" rx="13" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-opacity="0.45"/><text x="502" y="421" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Ansible</text>
+<rect x="24" y="448" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="448" width="6" height="44" rx="3" fill="#4ADE80"/>
+<text x="46" y="476" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#4ADE80">CI/CD &amp; GitOps</text>
+<rect x="250" y="457" width="132" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="316" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">GitHub Actions</text>
+<rect x="390" y="457" width="94" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="438" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">GitLab CI</text>
+<rect x="493" y="457" width="79" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="532" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Jenkins</text>
+<rect x="580" y="457" width="79" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="620" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Argo CD</text>
+<rect x="667" y="457" width="132" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="733" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Argo Workflows</text>
+<rect x="808" y="457" width="56" height="26" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.45"/><text x="836" y="475" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Flux</text>
+<rect x="24" y="502" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="502" width="6" height="44" rx="3" fill="#FBBF24"/>
+<text x="46" y="530" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FBBF24">Observability</text>
+<rect x="250" y="511" width="102" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="301" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Prometheus</text>
+<rect x="360" y="511" width="79" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="400" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Grafana</text>
+<rect x="447" y="511" width="125" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="510" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">OpenTelemetry</text>
+<rect x="580" y="511" width="56" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="608" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Loki</text>
+<rect x="644" y="511" width="64" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="676" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Tempo</text>
+<rect x="716" y="511" width="125" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="779" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Elasticsearch</text>
+<rect x="849" y="511" width="72" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/><text x="885" y="529" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Kibana</text>
+<rect x="24" y="556" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="556" width="6" height="44" rx="3" fill="#F472B6"/>
+<text x="46" y="584" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#F472B6">Security</text>
+<rect x="250" y="565" width="140" height="26" rx="13" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6" stroke-opacity="0.45"/><text x="320" y="583" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">HashiCorp Vault</text>
+<rect x="398" y="565" width="64" height="26" rx="13" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6" stroke-opacity="0.45"/><text x="430" y="583" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Trivy</text>
+<rect x="470" y="565" width="94" height="26" rx="13" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6" stroke-opacity="0.45"/><text x="517" y="583" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">SonarQube</text>
+<rect x="24" y="610" width="952" height="44" rx="12" fill="#111C33"/>
+<rect x="24" y="610" width="6" height="44" rx="3" fill="#CBD5E1"/>
+<text x="46" y="638" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#CBD5E1">Systems &amp; languages</text>
+<rect x="250" y="619" width="64" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="282" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Linux</text>
+<rect x="322" y="619" width="56" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="350" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Unix</text>
+<rect x="386" y="619" width="72" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="422" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Python</text>
+<rect x="466" y="619" width="56" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="494" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Bash</text>
+<rect x="530" y="619" width="41" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="551" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Go</text>
+<rect x="580" y="619" width="49" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.12" stroke="#CBD5E1" stroke-opacity="0.45"/><text x="604" y="637" text-anchor="middle" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Git</text>
+</svg>

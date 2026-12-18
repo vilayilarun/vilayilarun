@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Arun, Lead DevOps and Cloud-Native Engineer">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#14254A"/></linearGradient>
+ <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="0.5" stop-color="#818CF8"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1E2C4D" stroke-width="1"/></pattern>
+</defs>
+<rect width="1000" height="260" rx="22" fill="url(#bg)"/>
+<rect width="1000" height="260" rx="22" fill="url(#grid)" opacity="0.6"/>
+<g fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2" transform="translate(840,40) scale(0.8) translate(-755,-60)">
+ <polygon points="845,60 885,83 885,129 845,152 805,129 805,83"/>
+ <polygon points="905,120 935,137 935,172 905,189 875,172 875,137" stroke="#818CF8"/>
+ <polygon points="780,150 805,165 805,194 780,209 755,194 755,165" stroke="#F472B6"/>
+ <line x1="885" y1="106" x2="905" y2="120"/><line x1="805" y1="129" x2="790" y2="150"/>
+</g>
+<text x="60" y="98" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="54" font-weight="800" fill="#F8FAFC">Arun</text>
+<rect x="60" y="114" width="120" height="5" rx="2.5" fill="url(#acc)"/>
+<text x="60" y="156" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#E2E8F0">Lead DevOps &amp; Cloud-Native Engineer · Kubernetes Architect</text>
+<text x="60" y="190" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" fill="#94A3B8">12+ years building and running platforms in the cloud and in the data center</text>
+<g font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">
+ <rect x="60" y="208" width="53" height="28" rx="14" fill="#FB923C" fill-opacity="0.14" stroke="#FB923C" stroke-opacity="0.7"/><text x="86" y="227" text-anchor="middle" fill="#FB923C">AWS</text>
+ <rect x="122.6" y="208" width="69" height="28" rx="14" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.7"/><text x="157" y="227" text-anchor="middle" fill="#38BDF8">Azure</text>
+ <rect x="201.6" y="208" width="126" height="28" rx="14" fill="#4ADE80" fill-opacity="0.14" stroke="#4ADE80" stroke-opacity="0.7"/><text x="265" y="227" text-anchor="middle" fill="#4ADE80">Google Cloud</text>
+ <rect x="338.0" y="208" width="126" height="28" rx="14" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.7"/><text x="401" y="227" text-anchor="middle" fill="#A78BFA">VMware · KVM</text>
+ <rect x="474.4" y="208" width="110" height="28" rx="14" fill="#60A5FA" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.7"/><text x="529" y="227" text-anchor="middle" fill="#60A5FA">Kubernetes</text>
+ <rect x="594.4" y="208" width="102" height="28" rx="14" fill="#F472B6" fill-opacity="0.14" stroke="#F472B6" stroke-opacity="0.7"/><text x="645" y="227" text-anchor="middle" fill="#F472B6">DevSecOps</text>
+</g>
+</svg>

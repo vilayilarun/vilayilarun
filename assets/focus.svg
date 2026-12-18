@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="321" viewBox="0 0 1000 321" role="img" aria-label="Engineering focus">
+<rect width="1000" height="321" rx="22" fill="#0B1220"/>
+<rect x="24" y="20" width="310" height="130" rx="16" fill="#111C33" stroke="#60A5FA" stroke-opacity="0.35"/>
+<circle cx="54" cy="54" r="8" fill="#60A5FA"/>
+<text x="72" y="60" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Kubernetes everywhere</text>
+<text x="46" y="100" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">EKS, AKS and GKE in the cloud,</text>
+<text x="46" y="122" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">self-managed clusters on VMware and KVM.</text>
+<rect x="355" y="20" width="310" height="130" rx="16" fill="#111C33" stroke="#A78BFA" stroke-opacity="0.35"/>
+<circle cx="385" cy="54" r="8" fill="#A78BFA"/>
+<text x="403" y="60" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Data center &amp; virtualization</text>
+<text x="377" y="100" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">VMware vSphere, KVM and QEMU</text>
+<text x="377" y="122" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">hosts that carry on-prem workloads.</text>
+<rect x="686" y="20" width="310" height="130" rx="16" fill="#111C33" stroke="#F87171" stroke-opacity="0.35"/>
+<circle cx="716" cy="54" r="8" fill="#F87171"/>
+<text x="734" y="60" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Network &amp; firewall security</text>
+<text x="708" y="100" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">FortiGate and Sophos on-prem,</text>
+<text x="708" y="122" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">cloud firewalls on AWS, Azure and GCP.</text>
+<rect x="24" y="171" width="310" height="130" rx="16" fill="#111C33" stroke="#94A3B8" stroke-opacity="0.35"/>
+<circle cx="54" cy="205" r="8" fill="#94A3B8"/>
+<text x="72" y="211" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Infrastructure as code</text>
+<text x="46" y="251" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">Terraform, Terragrunt, Ansible and Helm,</text>
+<text x="46" y="273" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">artifacts versioned in Sonatype Nexus.</text>
+<rect x="355" y="171" width="310" height="130" rx="16" fill="#111C33" stroke="#4ADE80" stroke-opacity="0.35"/>
+<circle cx="385" cy="205" r="8" fill="#4ADE80"/>
+<text x="403" y="211" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">GitOps delivery</text>
+<text x="377" y="251" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">Argo CD and Flux keep desired state</text>
+<text x="377" y="273" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">traceable from commit to cluster.</text>
+<rect x="686" y="171" width="310" height="130" rx="16" fill="#111C33" stroke="#FBBF24" stroke-opacity="0.35"/>
+<circle cx="716" cy="205" r="8" fill="#FBBF24"/>
+<text x="734" y="211" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Observability &amp; DevSecOps</text>
+<text x="708" y="251" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">Prometheus, Grafana, OpenTelemetry,</text>
+<text x="708" y="273" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif" font-size="14" fill="#CBD5E1">Vault, Trivy and SonarQube.</text>
+</svg>
